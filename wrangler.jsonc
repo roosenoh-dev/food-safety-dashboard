@@ -1,0 +1,20 @@
+{
+  // Food Safety Dashboard (Cloudflare Worker + D1)
+  "name": "food-safety-dashboard",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "food-safety-db",
+      "database_id": "db53f6c7-04d6-4c09-9a61-1606f6d65777"
+    }
+  ],
+  // jangan hapus variabel yang diisi lewat dashboard Cloudflare
+  "keep_vars": true
+}
